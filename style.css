@@ -1,0 +1,149 @@
+*{ box-sizing: border-box;
+    margin: 0;
+}
+
+#imagem{
+    background-image: url(author.jpg);
+    width: 7vh;
+    height: 7vh;
+    background-size: cover;
+    border-radius: 50%;
+    padding: 7vh;
+    margin-bottom: 12px;
+    align-items: center;
+    
+
+}
+
+#Esquerda {
+    padding-top: 3em;
+    padding-bottom: 50px;
+    padding-left: 5.7em;
+    padding-right: 5em;
+    width: 22%;
+    height: 100vh;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: sticky;
+    top: 0;
+  
+}
+
+#barra-lateral {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 17px;
+    align-items: center;
+    flex-direction: column;
+    position: sticky;
+    margin-bottom: 20px;
+    width: 20%;
+    padding: 0;
+}
+
+#Esquerda main{
+    font-weight: 500em;
+    padding-left: 60px;
+    margin-bottom: 40px;
+}
+
+#Esquerda li {
+    margin-bottom: 16px;
+    padding-left: 30px;
+    text-align: center;
+}
+
+#img1 {
+   
+    width: 100%;
+    height: 100vh;
+    
+    }
+
+
+
+
+body{
+    display: flex;
+    
+}
+
+.text1{
+    font-size: 25px;
+    color:#b1b1b1;
+    font-family: "Montserrat", sans-serif;
+    
+}
+#direita{
+    
+    display: flex;
+    
+    width: 80%;
+    background-color: fff;
+  
+}
+
+.imagem-direita { width: 50%;}
+.texto-direita { width: 50%; 
+display: flex;
+flex-direction: column  ;
+margin-top: 260px;
+margin-left: 5%;
+
+}
+
+.text2{
+    font-family: "Montserrat", sans-serif;
+    background: #fff;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #747474;
+}
+
+.text3{
+    font-family: "Montserrat", sans-serif;
+    background: #ffffff;
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #747474;
+}
+
+.text4{
+    font-family: "Montserrat", sans-serif;
+    background: #fff;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #747474;
+}
+
+.text5{
+    font-family: "Montserrat", sans-serif;
+    background: #fff;
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #747474;
+}
+
+.text6{
+    font-size: 42px;
+    font-family: 'Herr Von Muellerhoff';
+    font-style: normal;
+    font-weight: 400;
+}
+
+.laranja{
+    color: #ccb78f
+}
+
+.text7{
+    font-size: 43px;
+    font-family: "Montserrat", sans-serif;
+}
